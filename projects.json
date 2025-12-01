@@ -1,0 +1,39 @@
+[
+  {
+    "id": 1,
+    "title": "고등학교 졸업",
+    "shortDescription": "2024년 서라벌고등학교를 졸업하였습니다.",
+    "description": "2024년 서라벌고등학교를 졸업하였습니다.",
+    "tags": ["서라벌고등학교"],
+    "features": [
+      "서라벌고등학교"
+    ],
+    "link": "https://sorabol.sen.hs.kr/",
+    "image": "https://tse2.mm.bing.net/th/id/OIP.kd7Jh2R21U0GZp-YvcrtCAHaE7?rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "id": 2,
+    "title": "한국성서대학교 입학",
+    "shortDescription": "2025년 한국성서대학교를 입학하였습니다.",
+    "description": "2025년 한국성서대학교를 입학하였습니다.",
+    "tags": ["한국성서대학교", "AI융합학부"],
+    "features": [
+      "한국성서대학교"
+    ],
+    "link": "https://www.bible.ac.kr/",
+    "image": "https://th.bing.com/th/id/R.e8976298a680b0e4763df43f5e0c97e8?rik=bPdZuFtnfykQYg&riu=http%3a%2f%2fbareunmedia.cafe24.com%2fwp-content%2fuploads%2f2020%2f07%2f15461741671648.jpg&ehk=pSrD1Ky9A9Rkk%2fluqi%2bHco%2bTStz9vn3l8Sus3dEt2JM%3d&risl=&pid=ImgRaw&r=0"
+  },
+  {
+    "id": 3,
+    "title": "여름스터디 날씨앱 개발 프로젝트",
+    "shortDescription": "여름스터디 날씨앱 개발 프로젝트에 대한 설명입니다. 파이썬 프로그래밍 언어를 사용하여 개발된 날씨앱입니다.",
+    "description": "여름스터디 날씨앱 개발 프로젝트에 대한 상세 설명입니다. 파이썬 프로그래밍 언어를 사용하여 개발된 날씨앱입니다.",
+    "tags": ["Python", "날씨앱"],
+    "features": [
+      "날씨앱"
+    ],
+    "link": "https://github.com/dashboard",
+    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=400&fit=crop"
+  }
+]
+
